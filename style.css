@@ -1,0 +1,115 @@
+body {
+    font-famiy:'Poppins', sans-serif ;
+    background: linear-gradient(135deg,#1d2671,#c33764);
+    color: #fff;
+    display:flex;
+    justify-content : center ;
+    padding: 20px;
+}
+.container{
+    width: 400px;
+    background: rgba(0,0,0,0.6);
+    padding:20px;
+    border-radius: 15px;
+    box-shadow:0 0 15px rgba(0,0,0,0.4);
+}
+h1{
+    text-align:center ;
+    font-famiy:'Playfair Display', serif;
+    margin-bottom: 20px ;
+    background: black;
+    color: gold;
+    border-radius: 15px;
+    box-shadow: 0 2px 5px gold ;
+}
+.balance{
+    text-align:center ;
+    margin-bottom: 20px ;
+}
+.balance p{
+    font-size:28px;
+    font-weight: bold ;
+    color:  #f4ffaa;
+}
+.summary {
+    display: flex ;
+    justify-content :space-between;
+    margin-bottom:20px;
+}
+.income {
+    background: rgba(0,255,0,0.2);
+    color: white;
+    border-radius :10px ;
+    background: black;
+    text-align:center ;
+}
+.expense{
+    background: rgba(255,0,0,0.2);
+    color: white;
+    border-radius :10px ;
+    background: black;
+    text-align:center ;
+}
+form{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    margin-bottom :20px ;
+}
+input, button {
+    padding: 10px;
+    border :none ;
+    border-radius: 8px;
+}
+button{
+    background: #00c9ff;
+    color: #000;
+    font-weight :bold ;
+    cursor: pointer ;
+}
+button:hover {
+    background: #92fe9d;
+}
+ul{
+    list-style:none;
+}
+li{
+    background: #fff;
+    color: #000;
+    margin-bottom :10px ;
+    border-radius: 8px;
+    display:flex;
+    justify-content: space-between ;
+    align-items : center ;
+}
+li.plus{
+    background: green;
+}
+li.minus{
+    background: red;
+}
+.delete-btn{
+    color: red;
+    background: black;
+    border: none ;
+    padding: 5px;
+    cursor: pointer ;
+}
+h2{
+    color: #b3bb7d;
+}
+#income{
+    color: green;
+}
+#expense{
+    color: red;
+}
+.income h3{
+    color: #b3bb7d;
+}
+.expense h3{
+    color: #b3bb7d;
+}
+h3{
+    color: #7e7e7e44;
+}
